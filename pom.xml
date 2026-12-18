@@ -81,7 +81,7 @@
 
         <arguments />
 
-        <asm.version>9.10.1</asm.version>
+        <asm.version>9.11.1</asm.version>
         <spring.version>5.3.39</spring.version>
         <!-- maven API version the maven-xbean-plugin is built against, do not use maven.version which is set by the running maven -->
         <mvn.version>3.9.11</mvn.version>
